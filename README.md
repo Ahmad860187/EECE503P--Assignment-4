@@ -2,9 +2,9 @@
 
 A hand-written ReAct agent (Thought / Action / Observation text loop, no native function calling) built as a
 LangGraph state graph on Gemini, plus a small scored test set used to compare three personas, six
-prompting setups and nine sampling/model configurations. EECE 503P/798S (AUB), Assignment 4, October 2026.
+prompting setups and nine sampling/model configurations.
 
-The business is the same as in Assignment 3: Clean Break, a small Beirut service for the practical side of a
+The business is the same as in the [chat assistant](https://github.com/Ahmad860187/clean-break-chat-assistant): Clean Break, a small Beirut service for the practical side of a
 breakup. Everything is in `react_agent.ipynb`; `report.pdf` is the written report.
 
 ## How it works

@@ -5,7 +5,7 @@ LangGraph state graph on Gemini, plus a small scored test set used to compare th
 prompting setups and nine sampling/model configurations.
 
 The business is the same as in the [chat assistant](https://github.com/Ahmad860187/clean-break-chat-assistant): Clean Break, a small Beirut service for the practical side of a
-breakup. Everything is in `react_agent.ipynb`; `report.pdf` is the written report.
+breakup. Everything is in `react_agent.ipynb`.
 
 ## How it works
 
